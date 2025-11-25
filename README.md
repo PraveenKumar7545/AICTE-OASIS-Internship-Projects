@@ -25,6 +25,7 @@ This repository contains Java projects completed during my AICTE OASIS Infobyte 
 3. Run: `java Filename`
 
 ## 👨‍💻 Developer
-[Your Name]
+M.Praveen Kumar
 - AICTE OASIS Infobyte Intern
-- [Your Email/Contact]
+- praveenkumargreep7545@gmail.com
+  
