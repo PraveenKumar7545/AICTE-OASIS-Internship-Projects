@@ -3,7 +3,7 @@
 This repository contains Java projects completed during my AICTE OASIS Infobyte internship.
 
 ## 📁 Projects Included
-
+ 
 ### Task 2: Number Guessing Game
 - **File:** `NumberGuessingGame.java`
 - **Description:** A simple Java game where user guesses a randomly generated number
